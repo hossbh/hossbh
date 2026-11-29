@@ -10,7 +10,7 @@ Mechanical and Systems Engineer | Ph.D. in Engineering Management | New Product 
 
 ## Repositories
 - [Optimization Explorer](https://hossbh.github.io/Optimization-Explorer/): 58 optimization algorithms in ten problem classes, from Newton and SQP to the simplex method, NSGA-II and topology optimization, with your own problems and downloadable reports ([code](https://github.com/hossbh/Optimization-Explorer))
-- [Mathematical Spaces Explorer](https://hossbh.github.io/Mathematical-Spaces-Explorer/): 45 interactive mathematical spaces, from topologies and metric spaces to Banach and Hilbert spaces, curved manifolds and phase spaces, with axioms checked on your own numbers ([code](https://github.com/hossbh/Mathematical-Spaces-Explorer))
+- [Mathematical Spaces Explorer](https://hossbh.github.io/Mathematical-Spaces-Explorer/): 52 interactive mathematical spaces, from topologies and metric spaces to Banach, Hilbert and Sobolev spaces, curved manifolds, black holes and phase spaces, with axioms checked on your own numbers ([code](https://github.com/hossbh/Mathematical-Spaces-Explorer))
 - [Cellular Automata Explorer](https://hossbh.github.io/Cellular-Automata-Explorer/): 3-D cellular automata in the browser, with rule editing, seed drawing ([code](https://github.com/hossbh/Cellular-Automata-Explorer))
 - [Agent-Based Modeling Explorer](https://hossbh.github.io/Agent-Based-Modeling-Explorer/): ten agent-based models in 3-D, with editable rules and a parameter-sweep lab ([code](https://github.com/hossbh/Agent-Based-Modeling-Explorer))
 - [MAUT](https://github.com/hossbh/MAUT): multi-attribute utility decision model with Monte Carlo and sensitivity analysis
